@@ -1,6 +1,6 @@
 # Used tools
 
-## Site CSS tempale
+## Site CSS template
 For the site template I used a base template called stisla, this save time on design css styles providing a already good look site. This template is based on bootstrap, a well known css framework that will help to community help.
 * [Why use a template](https://css-tricks.com/should-you-use-a-template/) 
 * [Stisla](https://getstisla.com/)
